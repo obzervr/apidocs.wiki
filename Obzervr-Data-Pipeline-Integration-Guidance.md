@@ -237,8 +237,7 @@ EXEC pipeline.sp_GetAssignments
 ---
 
 ## Entity Catalog
-
-The following tables are available through the data pipeline, organized by size classification.
+The following data tables are available through the data pipeline, organized by size classification.
 
 [!IMPORTANT]
 See the [data catalog](Data-Reference-Catalog.md) for details of each entity and their properties.
@@ -256,26 +255,6 @@ High-volume transactional data requiring careful pagination.
 | **FactTimeSeriesFieldMeasurements** | `pipeline.sp_GetTimeSeriesFieldMeasurements` | 1,000 | 1,000,000 | Yes | No | Time-series field measurements with soft delete support |
 | **FactTimeSeries** | `pipeline.sp_GetTimeSeries` | 1,000 | 100,000 | Yes | No | Time-series parent records |
 
-#### Example: FactAssignmentDetailsSnapshot
-
-```sql
--- Incremental load with pagination
-EXEC pipeline.sp_GetAssignmentDetailsSnapshot
-    @LastPagingId = 0x0000000000003030,
-    @RowCount = 100000;
-```
-
-**Key Columns:**
-- `TenantId`: Tenant identifier
-- `AssignmentId`: Reference to parent assignment
-- `UserId`, `TeamId`: Assignment allocation
-- `Status`: Current assignment status
-- `SnapshotTimestamp`: When snapshot was captured
-- `PagingId`: Rowversion for pagination
-- `LastLoaded`: ETL timestamp for incremental loads
-
----
-
 ### Large Entities
 
 Moderate-volume operational data.
@@ -288,27 +267,6 @@ Moderate-volume operational data.
 | **FactAssignmentTags** | `pipeline.sp_GetAssignmentTags` | 1,000 | 100,000 | Yes | No | Tags/labels associated with assignments |
 | **FactAssignmentFieldOperators** | `pipeline.sp_GetAssignmentFieldOperators` | 1,000 | 100,000 | Yes | No | Field operator assignments |
 
-#### Example: DimAssignments
-
-```sql
--- Full dimension load with soft delete handling
-EXEC pipeline.sp_GetAssignments
-    @TenantIdList = 'TENANT-001',
-    @RowCount = 50000;
-```
-
-**Key Columns:**
-- `Id`: Unique assignment identifier (GUID)
-- `TenantId`: Tenant identifier
-- `AssignmentCode`: Business key
-- `Status`: Assignment workflow status
-- `AssignedTo`: User assigned
-- `CreatedDate`, `LastUpdated`: Audit timestamps
-- `IsDeleted`: Soft delete flag
-- `PagingId`: For pagination
-
----
-
 ### Medium Entities
 
 Entities with moderate data volumes, may vary by customer.
@@ -319,8 +277,6 @@ Entities with moderate data volumes, may vary by customer.
 | **FactAssignmentPointAttributes** | `pipeline.sp_GetAssignmentPointAttributes` | 1,000 | 100,000 | Large/Extra Large for some customers |
 | **FactTimeSeriesFieldMeasurementDocuments** | `pipeline.sp_GetTimeSeriesFieldMeasurementDocuments` | 1,000 | 100,000 | Document attachments (photographs, videos, files, etc.) for measurements |
 | **FactTimeSeriesSectionDocuments** | `pipeline.sp_GetTimeSeriesSectionDocuments` | 1,000 | 10,000 | Section-level documents |
-
----
 
 ### Small Entities
 
@@ -342,15 +298,6 @@ Reference data, configuration tables, and lookup tables.
 | **FactTeamUsers** | `pipeline.sp_GetTeamUsers` | 1,000 | 1,000 | Yes | Team membership |
 | **FactFieldMeasurementTables** | `pipeline.sp_GetFieldMeasurementTableContents` | 10,000 | 10,000 | Yes | Table measurement data |
 | **DimFieldMeasurementTables** | `pipeline.sp_GetFieldMeasurementTableDefinitions` | 100 | 100 | Yes | Table definitions |
-
-#### Example: Small Entity (Lookup Table)
-
-```sql
--- Simple full load - no pagination needed
-EXEC pipeline.sp_GetAssignmentStatus;
-
--- Result: ~10 rows or less
-```
 
 ---
 
