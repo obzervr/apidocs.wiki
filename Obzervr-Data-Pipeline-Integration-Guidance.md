@@ -29,10 +29,10 @@ Data developers and integration developers can use this specification to underst
 
 ## Getting Started
 To get connected and started with an Obzervr Pipeline you will need to complete these activities
-[] Request the data pipeline from [Obzervr Support](support.obzervr.com) or your Obzervr Customer Success Manager
-[] To access the pipeline you'll need to let us know which IP addresses or CIDR range of addresses need to be able to access the pipeline
-[] Connection details and credentials will be shared with your agreed contact person
-[] Use your favourite ETL tools to connect and start synchronising your data!
+- Request the data pipeline from [Obzervr Support](support.obzervr.com) or your Obzervr Customer Success Manager
+- To access the pipeline you'll need to let us know which IP addresses or CIDR range of addresses need to be able to access the pipeline
+- Connection details and credentials will be shared with your agreed contact person
+- Use your favourite ETL tools to connect and start synchronising your data!
 
 ---
 
