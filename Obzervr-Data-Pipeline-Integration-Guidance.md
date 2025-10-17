@@ -15,14 +15,24 @@ Data developers and integration developers can use this specification to underst
 
 ## Table of Contents
 
-1. [Architecture Overview](#architecture-overview)
-2. [Authentication & Rate Limiting](#authentication--rate-limiting)
-3. [Common Parameters](#common-parameters)
-4. [Data Extraction Patterns](#data-extraction-patterns)
-5. [Entity Catalog](#entity-catalog)
-6. [Error Handling](#error-handling)
-7. [Best Practices](#best-practices)
-8. [Code Examples](#code-examples)
+1. [Getting Started](#getting-started)
+2. [Architecture Overview](#architecture-overview)
+3. [Authentication & Rate Limiting](#authentication--rate-limiting)
+4. [Common Parameters](#common-parameters)
+5. [Data Extraction Patterns](#data-extraction-patterns)
+6. [Entity Catalog](#entity-catalog)
+7. [Error Handling](#error-handling)
+8. [Best Practices](#best-practices)
+9. [Code Examples](#code-examples)
+
+---
+
+## Getting Started
+To get connected and started with an Obzervr Pipeline you will need to complete these activities
+[] Request the data pipeline from [Obzervr Support](support.obzervr.com) or your Obzervr Customer Success Manager
+[] To access the pipeline you'll need to let us know which IP addresses or CIDR range of addresses need to be able to access the pipeline
+[] Connection details and credentials will be shared with your agreed contact person
+[] Use your favourite ETL tools to connect and start synchronising your data!
 
 ---
 
