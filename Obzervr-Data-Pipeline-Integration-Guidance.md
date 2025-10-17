@@ -1,5 +1,3 @@
-# Obzervr Data Pipeline Integration Guidance
-
 ## Overview
 
 This document provides technical guidance for integrating with the Obzervr Data Pipeline to synchronize data from Obzervr into external data stores and analytics systems for reporting purposes.
