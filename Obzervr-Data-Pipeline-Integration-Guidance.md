@@ -266,7 +266,7 @@ High-volume transactional data requiring careful pagination.
 | **FactAssignmentDetailsSnapshot** | `pipeline.sp_GeAssignmentDetailsSnapshot` | 1,000 | 100,000 | No | Yes | Assignment details at point in time |
 | **FactAssignmentProgressSnapshot** | `pipeline.sp_GetAssignmentProgressSnapshot` | 1,000 | 100,000 | No | Yes | Work order completion percentages.|
 | **FactAuditsUserAssignment** | `pipeline.sp_GetAuditsUserAssignment` | 1,000 | 100,000 | No | Yes | User assignment audit trail |
-| **FactAuditCommandCountSnapshotHourly** | `pipeline.sp_GetAuditCommandCountSnapshotHourly`<br/>`pipeline.sp_GetFactAuditCommandCountSnapshotHourly` | 1,000 | 100,000 | No | Yes | Hourly command usage statistics |
+| **FactAuditCommandCountSnapshotHourly** | `pipeline.sp_GetAuditCommandCountSnapshotHourly` | 1,000 | 100,000 | No | Yes | Hourly command usage statistics |
 | **FactTimeSeriesFieldMeasurements** | `pipeline.sp_GetTimeSeriesFieldMeasurements` | 1,000 | 1,000,000 | Yes | No | Time-series field measurements with soft delete support |
 | **FactTimeSeries** | `pipeline.sp_GetTimeSeries` | 1,000 | 100,000 | Yes | No | Time-series parent records |
 
