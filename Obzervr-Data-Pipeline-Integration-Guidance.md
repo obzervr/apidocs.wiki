@@ -40,7 +40,13 @@ To get connected and started with an Obzervr Pipeline you will need to complete 
 ### Authentication
 Systems are required to authenticate using a pre-shared service principal. The service principal consists of a unique client id and secret and this is provided to you by your Obzervr customer success manager upon provisioning of the pipeline.
 
-** Secret Expiry and Rotation **
+Your designated contact will be provided the following:
+- Client Id
+- Client Secret
+- Server DNS address
+- Database Name
+
+**Secret Expiry and Rotation**
 The service principal secret expires annually. 2 months before expiry your Obzervr customer success manager will provide the assigned contact with an updated credential. It's important that these updated credentials are rotated before expiry to avoid disruptions with data pipeline ETL processes.
 
 ### Work rate Management
