@@ -16,8 +16,8 @@ Data developers and integration developers can use this specification to underst
 ## Table of Contents
 
 1. [Getting Started](#getting-started)
-2. [Architecture Overview](#architecture-overview)
-3. [Authentication & Rate Limiting](#authentication--rate-limiting)
+2. [Authentication & Rate Limiting](#authentication--rate-limiting)
+3. [Architecture Overview](#architecture-overview)
 4. [Common Parameters](#common-parameters)
 5. [Data Extraction Patterns](#data-extraction-patterns)
 6. [Entity Catalog](#entity-catalog)
@@ -33,28 +33,6 @@ To get connected and started with an Obzervr Pipeline you will need to complete 
 - [ ] **To access the pipeline you'll need to let us know which IP addresses or CIDR range of addresses need to be able to access the pipeline**
 - [ ] Connection details and credentials will be shared with your agreed contact person
 - [ ] Use your favourite ETL tools to connect and start synchronising your data!
-
----
-
-## Architecture Overview
-
-### Data Pipeline Design
-
-The Obzervr Data Pipeline provides read-only access to operational data through a set of stored procedures in the `pipeline` schema. All procedures follow consistent patterns for:
-
-- **Pagination**: Using `PagingId` (rowversion) for efficient incremental CDC data retrieval
-- **Incremental Loading**: Optional Date-based filtering via `LastUpdatedStart` and `LastUpdatedEnd` forincremental refresh systems that require date ranges (E.g. Power BI)
-- **Multi-tenancy**: Tenant filtering via `TenantIdList`
-- **Rate Limiting**: Monitored work rates to prevent system overload
-
-### Key Concepts
-
-| Concept | Description |
-|---------|-------------|
-| **PagingId** | A SQL Server `rowversion` data type used for ordering and pagination. Guaranteed to be monotonically increasing. |
-| **Soft Delete** | Some entities support soft deletes where `IsDeleted = 1` indicates logical deletion |
-| **Insert Only** | Some fact tables are append-only (no updates), simplifying CDC logic |
-| **Snapshot Tables** | Point-in-time snapshots of data, captured at specific intervals |
 
 ---
 
@@ -82,6 +60,28 @@ THROW 50001, 'Request rate limited. Please follow rate limiting guidance to avoi
 - Implement exponential backoff
 - Review your extraction frequency
 - Contact Obzervr support for lease configuration adjustments
+
+---
+
+## Architecture Overview
+
+### Data Pipeline Design
+
+The Obzervr Data Pipeline provides read-only access to operational data through a set of stored procedures in the `pipeline` schema. All procedures follow consistent patterns for:
+
+- **Pagination**: Using `PagingId` (rowversion) for efficient incremental CDC data retrieval
+- **Incremental Loading**: Optional Date-based filtering via `LastUpdatedStart` and `LastUpdatedEnd` forincremental refresh systems that require date ranges (E.g. Power BI)
+- **Multi-tenancy**: Tenant filtering via `TenantIdList`
+- **Rate Limiting**: Monitored work rates to prevent system overload
+
+### Key Concepts
+
+| Concept | Description |
+|---------|-------------|
+| **PagingId** | A SQL Server `rowversion` data type used for ordering and pagination. Guaranteed to be monotonically increasing. |
+| **Soft Delete** | Some entities support soft deletes where `IsDeleted = 1` indicates logical deletion |
+| **Insert Only** | Some fact tables are append-only (no updates), simplifying CDC logic |
+| **Snapshot Tables** | Point-in-time snapshots of data, captured at specific intervals |
 
 ---
 
