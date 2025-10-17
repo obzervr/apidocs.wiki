@@ -41,6 +41,7 @@ To get connected and started with an Obzervr Pipeline you will need to complete 
 Systems are required to authenticate using a pre-shared service principal. The service principal consists of a unique client id and secret and this is provided to you by your Obzervr customer success manager upon provisioning of the pipeline.
 
 Your designated contact will be provided the following:
+- Tenant Id
 - Client Id
 - Client Secret
 - Server DNS address
