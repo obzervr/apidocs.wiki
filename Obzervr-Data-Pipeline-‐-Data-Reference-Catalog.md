@@ -893,8 +893,6 @@ CREATE TABLE [dbo].[Staging_FactAssignmentTags]
 
 Retrieves DimAssignmentPoints data. Add detailed description here.
 
-**Notes:** It is Large to Extra Large based on customers. Bluescope has Extra large data
-
 #### Usage Example
 
 ```sql
