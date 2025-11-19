@@ -1,7 +1,3 @@
-# Power BI Data Cube Semantic Model Guidance
-
----
-
 ## Table of Contents
 
 1. [Introduction](#introduction)
