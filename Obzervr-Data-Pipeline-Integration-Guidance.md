@@ -36,15 +36,13 @@ At its core, the Data Pipeline prepares and exposes your valuable Obzervr operat
 
 ### How It Works
 
-The Obzervr Data Pipeline extracts your operational data from the Obzervr platform, transforms it into analytics-ready formats, and makes it available for retrieval by your organization's data processes.
+The Data Pipeline operates through three key stages:
 
-The Data Pipeline performs several key functions:
+1. **Extract:** Securely retrieves your operational data from your Obzervr tenant data stores
+2. **Transform:** Converts the data into analytics-optimized structures with proper relationships and clear naming conventions
+3. **Load:** Makes the transformed data available for your team to access through your own ETL/ELT processes and analytics tools
 
-- **Data Extraction:** Securely extracts your operational data from your Obzervr tenant data stores.
-- **Transformation:** Processes data into analytics-optimized structures with proper relationships and naming conventions
-- **Availability:** Makes the transformed data accessible for your team to retrieve through your own ETL/ELT processes and analytics tools
-
-By implementing the Obzervr Data Pipeline, your organization gains the ability to access your operational data on your terms, allowing for deeper insights, more comprehensive analysis, and better-informed decision-making across your business operations.
+This ETL (Extract, Transform, Load) process ensures your Obzervr data is readily accessible in your preferred analytics environment, enabling deeper insights and better-informed decision-making across your operations.
 
 ## Getting Started
 To get connected and started with an Obzervr Pipeline you will need to complete these activities
