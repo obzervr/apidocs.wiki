@@ -27,6 +27,25 @@ Data developers and integration developers can use this specification to underst
 
 ---
 
+## What is the Data Pipeline?
+The Obzervr Data Pipeline is a powerful service designed to make your Obzervr operational data available to your organization's analytics environment. This section provides an overview of what the Data Pipeline is, how it works, and the benefits it offers to your organization.
+
+At its core, the Data Pipeline prepares and exposes your valuable Obzervr operational data so you can retrieve it using your existing analytics tools and platforms. Rather than being limited to standard reports, this service empowers your organization to create customized analytics solutions that meet your specific business requirements.
+
+<img width="1177" height="397" alt="image" src="https://github.com/user-attachments/assets/b8071a0c-df94-48f5-9b4e-3baf2ecb2269" />
+
+### How It Works
+
+The Obzervr Data Pipeline extracts your operational data from the Obzervr platform, transforms it into analytics-ready formats, and makes it available for retrieval by your organization's data processes.
+
+The Data Pipeline performs several key functions:
+
+- **Data Extraction:** Securely extracts your operational data from your Obzervr tenant data stores.
+- **Transformation:** Processes data into analytics-optimized structures with proper relationships and naming conventions
+- **Availability:** Makes the transformed data accessible for your team to retrieve through your own ETL/ELT processes and analytics tools
+
+By implementing the Obzervr Data Pipeline, your organization gains the ability to access your operational data on your terms, allowing for deeper insights, more comprehensive analysis, and better-informed decision-making across your business operations.
+
 ## Getting Started
 To get connected and started with an Obzervr Pipeline you will need to complete these activities
 - [ ] Request the data pipeline from [Obzervr Support](support.obzervr.com) or your Obzervr Customer Success Manager
